@@ -2,48 +2,94 @@
   <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" />
 </div>
 
-###
+<h1 align="center">Hi 👋, I'm Joan Torres</h1>
 
-<h1 align="center">Hey 👋, I'm Joan</h1>
+<h3 align="center">Software Engineering Student | Aspiring Full Stack Developer</h3>
 
-###
+---
 
-<h3 align="left">👨‍💻 About Me</h3>
+## 👨‍💻 About Me
 
-<p align="left">
-I'm Joan Torres from Dominican Republic 🇩🇴 <br><br>
+I'm Joan Torres from the Dominican Republic 🇩🇴.
 
-- 🎓 Software Engineering student <br>
-- 🏦 Working at a bank <br>
-- 🌱 Currently learning JavaScript, React and Node.js <br>
-- 💡 Focused on improving my frontend and backend skills <br>
-- 🎮 I enjoy playing shooter games and building small projects <br>
+- 🎓 Software Engineering student
+- 🏦 Currently working at Banco Popular Dominicano
+- 💻 Passionate about web development and software engineering
+- 🌱 Currently learning React, Node.js, Express and databases
+- 🚀 Building projects to strengthen my frontend and backend skills
+- 🎯 Interested in Full Stack Development, Cloud and DevOps
+- 🎮 I enjoy video games and solving programming challenges
 
-</p>
+---
 
-###
+## 🛠️ Technologies & Tools
 
-<h3 align="left">🛠 Languages and Tools (Learning)</h3>
+### Frontend
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40"/>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40"/>
-  <img width="12" />
+<div>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40"/>
-  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40"/>
 </div>
 
-###
+### Backend
 
-<h3 align="left">🚀 Goals</h3>
+<div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40"/>
+</div>
 
-<p align="left">
-- Build real-world projects <br>
-- Improve my React skills <br>
-- Learn backend development deeply <br>
-- Get my first opportunity as a developer 💻
-</p>
+### Databases
+
+<div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40"/>
+</div>
+
+### Tools
+
+<div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="40"/>
+</div>
+
+---
+
+## 📚 Currently Learning
+
+- React
+- Node.js
+- Express.js
+- MongoDB
+- REST APIs
+- SQL
+- Responsive Web Design
+
+---
+
+## 🚀 Projects
+
+- 🎬 Movie CRUD Application
+- 📡 API Consumption with JavaScript
+- 🏦 ATM System (Java)
+- 🌐 Personal Web Projects
+
+---
+
+## 🎯 Goals
+
+- Build real-world Full Stack applications
+- Improve React and Node.js skills
+- Learn Cloud Computing (AWS)
+- Learn DevOps fundamentals
+- Get my first Software Developer position
+
+---
+
+## 📫 Contact
+
+- GitHub: https://github.com/joant20
