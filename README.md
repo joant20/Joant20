@@ -1,16 +1,49 @@
-## Hi there 👋
+<div align="center">
+  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" />
+</div>
 
-<!--
-**joant20/Joant20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+###
 
-Here are some ideas to get you started:
+<h1 align="center">Hey 👋, I'm Joan</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###
+
+<h3 align="left">👨‍💻 About Me</h3>
+
+<p align="left">
+I'm Joan Torres from Dominican Republic 🇩🇴 <br><br>
+
+- 🎓 Software Engineering student <br>
+- 🏦 Working at a bank <br>
+- 🌱 Currently learning JavaScript, React and Node.js <br>
+- 💡 Focused on improving my frontend and backend skills <br>
+- 🎮 I enjoy playing shooter games and building small projects <br>
+
+</p>
+
+###
+
+<h3 align="left">🛠 Languages and Tools (Learning)</h3>
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/>
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40"/>
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40"/>
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40"/>
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40"/>
+</div>
+
+###
+
+<h3 align="left">🚀 Goals</h3>
+
+<p align="left">
+- Build real-world projects <br>
+- Improve my React skills <br>
+- Learn backend development deeply <br>
+- Get my first opportunity as a developer 💻
+</p>
