@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi 👋, I'm Joan Torres</h1>
 
-<h3 align="center">Software Engineering Student | Backend Developer</h3>
+<h3 align="center">Software Engineering Student | Junior Developer in Training</h3>
 
 ---
 
@@ -12,12 +12,14 @@
 
 I'm Joan Torres from the Dominican Republic 🇩🇴.
 
-- 🎓 Software Engineering student
-- 💻 Passionate about backend development and software engineering
-- 🌱 Currently learning Node.js, Express and databases
-- 🚀 Building projects to strengthen my backend development skills
-- 🎯 Interested in REST APIs, databases and software architecture
-- 🎮 I enjoy video games and building programming projects
+* 🎓 Software Engineering student
+* 💻 Junior developer in training
+* 🌱 Currently strengthening my programming logic and backend development skills
+* 🚀 Building projects to gain practical experience
+* 🔧 Learning to build REST APIs and CRUD applications
+* 🗄️ Working with SQL and NoSQL databases
+* 🌐 Also developing frontend projects with React
+* 🎮 I enjoy video games and building programming projects
 
 ---
 
@@ -29,6 +31,13 @@ I'm Joan Torres from the Dominican Republic 🇩🇴.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40"/>
+</div>
+
+### Frontend
+
+<div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40"/>
 </div>
 
 ### Backend
@@ -45,45 +54,34 @@ I'm Joan Torres from the Dominican Republic 🇩🇴.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40"/>
 </div>
 
-### Other Technologies
+### Tools
 
 <div>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40"/>
 </div>
 
 ---
 
 ## 📚 Currently Learning
 
-- Node.js
-- Express.js
-- MongoDB
-- MySQL
-- REST APIs
-- Software Architecture
+* Programming logic
+* JavaScript
+* Node.js
+* Express.js
+* MongoDB
+* MySQL
+* REST APIs
+* Git & GitHub
+* Docker
+* Software architecture
+* Backend development
 
 ---
 
 ## 🚀 Projects
 
-- 🎬 Movie Management API
-- 📡 API Consumption with JavaScript
-- 🎥 React Movie Application
-- 💾 CRUD Applications with MySQL and MongoDB
+### 🍔 Restaurant Ordering & Delivery App
 
----
-
-## 🎯 Goals
-
-- Become a Backend Developer
-- Master Node.js and Express
-- Design scalable REST APIs
-- Learn Cloud Computing (AWS)
-- Get my first opportunity as a Backend Developer
-
----
-
-## 📫 Connect with me
-
-- GitHub: **github.com/joant20**
+Collaborative
